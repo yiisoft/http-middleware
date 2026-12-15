@@ -24,9 +24,7 @@ final class PredefinedETagProvider implements ETagProviderInterface
     private readonly Iterator $iterator;
 
     /**
-     * @param iterable $tags Predefined {@see ETag} to be returned by the provider.
-     *
-     * @param iterable<int, ETag> $tags
+     * @param iterable<int, ETag> $tags Predefined {@see ETag} to be returned by the provider.
      */
     public function __construct(iterable $tags)
     {

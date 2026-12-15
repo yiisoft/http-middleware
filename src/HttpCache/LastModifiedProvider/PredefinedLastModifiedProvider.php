@@ -24,9 +24,7 @@ final class PredefinedLastModifiedProvider implements LastModifiedProviderInterf
     private readonly Iterator $iterator;
 
     /**
-     * @param iterable $dates Predefined dates to be returned by the provider.
-     *
-     * @param iterable<int, DateTimeImmutable> $dates
+     * @param iterable<int, DateTimeImmutable> $dates Predefined dates to be returned by the provider.
      */
     public function __construct(iterable $dates)
     {
