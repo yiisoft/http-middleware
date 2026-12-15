@@ -1,10 +1,10 @@
 # Yii HTTP Middleware Change Log
 
-## 1.3.1 under development
+## 1.3.1 December 15, 2026
 
 - Chg #35: Replace Psalm with PHPStan (@dyaskur, @vjik)
-- Enh #36: Add PHP 8.6 support (@dyaskur)
 - Enh #35: Narrow return type of `ConstantCacheControlProvider::get()` to `string` (@dyaskur)
+- Enh #36: Add PHP 8.6 support (@dyaskur)
 
 ## 1.3.0 August 24, 2026
 
