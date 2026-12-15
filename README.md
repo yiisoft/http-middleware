@@ -12,6 +12,7 @@
 [![Code Coverage](https://codecov.io/gh/yiisoft/http-middleware/branch/master/graph/badge.svg)](https://codecov.io/gh/yiisoft/http-middleware)
 [![Mutation testing badge](https://img.shields.io/endpoint?style=flat&url=https%3A%2F%2Fbadge-api.stryker-mutator.io%2Fgithub.com%2Fyiisoft%2Fhttp-middleware%2Fmaster)](https://dashboard.stryker-mutator.io/reports/github.com/yiisoft/http-middleware/master)
 [![Static analysis](https://github.com/yiisoft/http-middleware/actions/workflows/static.yml/badge.svg?branch=master)](https://github.com/yiisoft/http-middleware/actions/workflows/static.yml?query=branch%3Amaster)
+[![psalm-level](https://shepherd.dev/github/yiisoft/http-middleware/level.svg)](https://shepherd.dev/github/yiisoft/http-middleware)
 
 The package provides a collection of [PSR-15](https://www.php-fig.org/psr/psr-15/#12-middleware) middleware focused on
 HTTP features:
@@ -35,7 +36,7 @@ For proxy related middleware, there is a separate package [Yii Proxy Middleware]
 
 ## Requirements
 
-- PHP 8.1 - 8.5.
+- PHP 8.1 - 8.6.
 
 ## Installation
 
