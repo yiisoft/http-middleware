@@ -22,9 +22,7 @@ final class PredefinedTagProvider implements TagProviderInterface
     private readonly Iterator $iterator;
 
     /**
-     * @param iterable $tags Predefined tags to be returned by the provider.
-     *
-     * @param iterable<int, string> $tags
+     * @param iterable<int, string> $tags Predefined tags to be returned by the provider.
      */
     public function __construct(iterable $tags)
     {

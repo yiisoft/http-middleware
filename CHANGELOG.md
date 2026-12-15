@@ -2,7 +2,8 @@
 
 ## 1.3.1 under development
 
-- Chg #35: Replace Psalm with PHPStan (@dyaskur)
+- Chg #35: Replace Psalm with PHPStan (@dyaskur, @vjik)
+- Enh #35: Narrow return type of `ConstantCacheControlProvider::get()` to `string` (@dyaskur)
 
 ## 1.3.0 August 24, 2026
 
