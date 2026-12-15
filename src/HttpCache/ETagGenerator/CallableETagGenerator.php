@@ -7,20 +7,17 @@ namespace Yiisoft\HttpMiddleware\HttpCache\ETagGenerator;
 /**
  * Generates a string ETag value using a callable function.
  *
- * @psalm-type TCallable = callable(string): string
+ * @phpstan-type TCallable = callable(string): string
  */
 final class CallableETagGenerator implements ETagGeneratorInterface
 {
     /**
-     * @var callable
-     * @psalm-var TCallable
+     * @var TCallable
      */
     private $callable;
 
     /**
-     * @param callable $callable A callable function that takes a string seed and returns a string ETag value.
-     *
-     * @psalm-param TCallable $callable
+     * @param TCallable $callable A callable function that takes a string seed and returns a string ETag value.
      */
     public function __construct(callable $callable)
     {

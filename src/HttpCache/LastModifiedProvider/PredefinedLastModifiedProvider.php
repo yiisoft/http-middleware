@@ -19,14 +19,14 @@ use function is_array;
 final class PredefinedLastModifiedProvider implements LastModifiedProviderInterface
 {
     /**
-     * @psalm-var Iterator<int, DateTimeImmutable>
+     * @var Iterator<int, DateTimeImmutable>
      */
     private readonly Iterator $iterator;
 
     /**
      * @param iterable $dates Predefined dates to be returned by the provider.
      *
-     * @psalm-param iterable<int, DateTimeImmutable> $dates
+     * @param iterable<int, DateTimeImmutable> $dates
      */
     public function __construct(iterable $dates)
     {
@@ -47,13 +47,13 @@ final class PredefinedLastModifiedProvider implements LastModifiedProviderInterf
     }
 
     /**
-     * @psalm-param iterable<int, DateTimeImmutable> $iterable
-     * @psalm-return Iterator<int, DateTimeImmutable>
+     * @param iterable<int, DateTimeImmutable> $iterable
+     * @return Iterator<int, DateTimeImmutable>
      */
     private function createIterator(iterable $iterable): Iterator
     {
         if ($iterable instanceof Iterator) {
-            /** @psalm-var Iterator<int, DateTimeImmutable> */
+            /** @var Iterator<int, DateTimeImmutable> */
             return $iterable;
         }
 

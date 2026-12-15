@@ -2,7 +2,7 @@
 
 ## 1.3.1 under development
 
-- no changes in this release.
+- Chg #35: Replace Psalm with PHPStan (@dyaskur)
 
 ## 1.3.0 August 24, 2026
 

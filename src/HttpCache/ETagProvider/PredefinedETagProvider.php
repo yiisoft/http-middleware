@@ -19,14 +19,14 @@ use function is_array;
 final class PredefinedETagProvider implements ETagProviderInterface
 {
     /**
-     * @psalm-var Iterator<int, ETag>
+     * @var Iterator<int, ETag>
      */
     private readonly Iterator $iterator;
 
     /**
      * @param iterable $tags Predefined {@see ETag} to be returned by the provider.
      *
-     * @psalm-param iterable<int, ETag> $tags
+     * @param iterable<int, ETag> $tags
      */
     public function __construct(iterable $tags)
     {
@@ -47,13 +47,13 @@ final class PredefinedETagProvider implements ETagProviderInterface
     }
 
     /**
-     * @psalm-param iterable<int, ETag> $iterable
-     * @psalm-return Iterator<int, ETag>
+     * @param iterable<int, ETag> $iterable
+     * @return Iterator<int, ETag>
      */
     private function createIterator(iterable $iterable): Iterator
     {
         if ($iterable instanceof Iterator) {
-            /** @psalm-var Iterator<int, ETag> */
+            /** @var Iterator<int, ETag> */
             return $iterable;
         }
 

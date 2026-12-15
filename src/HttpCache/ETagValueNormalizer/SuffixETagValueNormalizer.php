@@ -28,7 +28,7 @@ final class SuffixETagValueNormalizer implements ETagValueNormalizerInterface
     /**
      * @param string|string[] $suffix A single suffix or a list of suffixes to remove from ETag values.
      *
-     * @psalm-param string|list<string> $suffix
+     * @param string|list<string> $suffix
      */
     public function __construct(string|array $suffix)
     {

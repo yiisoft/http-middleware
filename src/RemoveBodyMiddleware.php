@@ -34,9 +34,9 @@ final class RemoveBodyMiddleware implements MiddlewareInterface
      * @param array $removedHeaders List of headers to remove together with the body, for status codes not listed
      * in {@see $keepHeadersOnStatusCode}.
      *
-     * @psalm-param list<int> $statusCodes
-     * @psalm-param list<int> $keepHeadersOnStatusCode
-     * @psalm-param list<non-empty-string> $removedHeaders
+     * @param list<int> $statusCodes
+     * @param list<int> $keepHeadersOnStatusCode
+     * @param list<non-empty-string> $removedHeaders
      */
     public function __construct(
         private readonly StreamFactoryInterface $streamFactory,

@@ -13,13 +13,13 @@ use Psr\Http\Server\RequestHandlerInterface;
 /**
  * Middleware that responds with a redirect to the specified URL.
  *
- * @psalm-type ConditionCallable = callable(ServerRequestInterface):bool
+ * @phpstan-type ConditionCallable = callable(ServerRequestInterface):bool
  */
 final class RedirectMiddleware implements MiddlewareInterface
 {
     /**
      * @var callable
-     * @psalm-var ConditionCallable
+     * @var ConditionCallable
      */
     private readonly mixed $condition;
 
@@ -34,7 +34,7 @@ final class RedirectMiddleware implements MiddlewareInterface
      * static fn(ServerRequestInterface $request): bool => $request->getMethod() === 'POST'
      * ```
      *
-     * @psalm-param ConditionCallable|null $condition
+     * @param ConditionCallable|null $condition
      */
     public function __construct(
         private readonly ResponseFactoryInterface $responseFactory,
@@ -52,7 +52,7 @@ final class RedirectMiddleware implements MiddlewareInterface
      * @param string $url The URL to redirect to.
      * @param callable|null $condition Optional condition callable.
      *
-     * @psalm-param ConditionCallable|null $condition
+     * @param ConditionCallable|null $condition
      *
      * @see __construct()
      */
@@ -71,7 +71,7 @@ final class RedirectMiddleware implements MiddlewareInterface
      * @param string $url The URL to redirect to.
      * @param callable|null $condition Optional condition callable.
      *
-     * @psalm-param ConditionCallable|null $condition
+     * @param ConditionCallable|null $condition
      *
      * @see __construct()
      */
@@ -90,7 +90,7 @@ final class RedirectMiddleware implements MiddlewareInterface
      * @param string $url The URL to redirect to.
      * @param callable|null $condition Optional condition callable.
      *
-     * @psalm-param ConditionCallable|null $condition
+     * @param ConditionCallable|null $condition
      *
      * @see __construct()
      */
@@ -109,7 +109,7 @@ final class RedirectMiddleware implements MiddlewareInterface
      * @param string $url The URL to redirect to.
      * @param callable|null $condition Optional condition callable.
      *
-     * @psalm-param ConditionCallable|null $condition
+     * @param ConditionCallable|null $condition
      *
      * @see __construct()
      */

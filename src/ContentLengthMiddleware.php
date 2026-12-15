@@ -26,8 +26,8 @@ final class ContentLengthMiddleware implements MiddlewareInterface
      * @param array $removeOnStatusCode List of HTTP status codes for which an already present `Content-Length`
      * header should be removed.
      *
-     * @psalm-param list<int> $doNotAddOnStatusCode
-     * @psalm-param list<int> $removeOnStatusCode
+     * @param list<int> $doNotAddOnStatusCode
+     * @param list<int> $removeOnStatusCode
      */
     public function __construct(
         private readonly bool $removeOnTransferEncoding = true,

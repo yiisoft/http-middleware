@@ -20,7 +20,7 @@ final class ConstantCacheControlProvider implements CacheControlProviderInterfac
         private readonly string $value = self::DEFAULT_VALUE,
     ) {}
 
-    public function get(ServerRequestInterface $request): ?string
+    public function get(ServerRequestInterface $request): string
     {
         return $this->value;
     }
