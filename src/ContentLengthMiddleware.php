@@ -22,12 +22,10 @@ final class ContentLengthMiddleware implements MiddlewareInterface
      * @param bool $removeOnTransferEncoding Whether to remove the `Content-Length` header if `Transfer-Encoding` header
      * is present.
      * @param bool $add Whether to add the `Content-Length` header if not present.
-     * @param array $doNotAddOnStatusCode List of HTTP status codes where `Content-Length` header should not be added.
-     * @param array $removeOnStatusCode List of HTTP status codes for which an already present `Content-Length`
+     * @param list<int> $doNotAddOnStatusCode List of HTTP status codes where `Content-Length` header should not be
+     * added.
+     * @param list<int> $removeOnStatusCode List of HTTP status codes for which an already present `Content-Length`
      * header should be removed.
-     *
-     * @psalm-param list<int> $doNotAddOnStatusCode
-     * @psalm-param list<int> $removeOnStatusCode
      */
     public function __construct(
         private readonly bool $removeOnTransferEncoding = true,

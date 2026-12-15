@@ -13,13 +13,12 @@ use Psr\Http\Server\RequestHandlerInterface;
 /**
  * Middleware that responds with a redirect to the specified URL.
  *
- * @psalm-type ConditionCallable = callable(ServerRequestInterface):bool
+ * @phpstan-type ConditionCallable = callable(ServerRequestInterface):bool
  */
 final class RedirectMiddleware implements MiddlewareInterface
 {
     /**
-     * @var callable
-     * @psalm-var ConditionCallable
+     * @var ConditionCallable
      */
     private readonly mixed $condition;
 
@@ -27,14 +26,12 @@ final class RedirectMiddleware implements MiddlewareInterface
      * @param ResponseFactoryInterface $responseFactory Factory to create a response.
      * @param string $url The URL to redirect to.
      * @param int $statusCode The HTTP status code for the redirect response.
-     * @param callable|null $condition Optional condition callable with signature
+     * @param ConditionCallable|null $condition Optional condition callable with signature
      * `callable(ServerRequestInterface): bool`. If provided, the redirect is performed only when
      * the callable returns `true`. For example:
      * ```php
      * static fn(ServerRequestInterface $request): bool => $request->getMethod() === 'POST'
      * ```
-     *
-     * @psalm-param ConditionCallable|null $condition
      */
     public function __construct(
         private readonly ResponseFactoryInterface $responseFactory,
@@ -50,9 +47,7 @@ final class RedirectMiddleware implements MiddlewareInterface
      *
      * @param ResponseFactoryInterface $responseFactory Factory to create a response.
      * @param string $url The URL to redirect to.
-     * @param callable|null $condition Optional condition callable.
-     *
-     * @psalm-param ConditionCallable|null $condition
+     * @param ConditionCallable|null $condition Optional condition callable.
      *
      * @see __construct()
      */
@@ -69,9 +64,7 @@ final class RedirectMiddleware implements MiddlewareInterface
      *
      * @param ResponseFactoryInterface $responseFactory Factory to create a response.
      * @param string $url The URL to redirect to.
-     * @param callable|null $condition Optional condition callable.
-     *
-     * @psalm-param ConditionCallable|null $condition
+     * @param ConditionCallable|null $condition Optional condition callable.
      *
      * @see __construct()
      */
@@ -88,9 +81,7 @@ final class RedirectMiddleware implements MiddlewareInterface
      *
      * @param ResponseFactoryInterface $responseFactory Factory to create a response.
      * @param string $url The URL to redirect to.
-     * @param callable|null $condition Optional condition callable.
-     *
-     * @psalm-param ConditionCallable|null $condition
+     * @param ConditionCallable|null $condition Optional condition callable.
      *
      * @see __construct()
      */
@@ -107,9 +98,7 @@ final class RedirectMiddleware implements MiddlewareInterface
      *
      * @param ResponseFactoryInterface $responseFactory Factory to create a response.
      * @param string $url The URL to redirect to.
-     * @param callable|null $condition Optional condition callable.
-     *
-     * @psalm-param ConditionCallable|null $condition
+     * @param ConditionCallable|null $condition Optional condition callable.
      *
      * @see __construct()
      */

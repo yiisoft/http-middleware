@@ -137,7 +137,7 @@ final class HttpCacheMiddleware implements MiddlewareInterface
     }
 
     /**
-     * @psalm-return list<string>
+     * @return list<string>
      */
     private function extractRawETagValues(ServerRequestInterface $request): array
     {

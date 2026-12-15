@@ -17,14 +17,12 @@ use function is_array;
 final class PredefinedTagProvider implements TagProviderInterface
 {
     /**
-     * @psalm-var Iterator<int, string>
+     * @var Iterator<int, string>
      */
     private readonly Iterator $iterator;
 
     /**
-     * @param iterable $tags Predefined tags to be returned by the provider.
-     *
-     * @psalm-param iterable<int, string> $tags
+     * @param iterable<int, string> $tags Predefined tags to be returned by the provider.
      */
     public function __construct(iterable $tags)
     {
@@ -45,13 +43,13 @@ final class PredefinedTagProvider implements TagProviderInterface
     }
 
     /**
-     * @psalm-param iterable<int, string> $iterable
-     * @psalm-return Iterator<int, string>
+     * @param iterable<int, string> $iterable
+     * @return Iterator<int, string>
      */
     private function createIterator(iterable $iterable): Iterator
     {
         if ($iterable instanceof Iterator) {
-            /** @psalm-var Iterator<int, string> */
+            /** @var Iterator<int, string> */
             return $iterable;
         }
 

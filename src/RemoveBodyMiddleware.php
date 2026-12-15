@@ -28,15 +28,11 @@ final class RemoveBodyMiddleware implements MiddlewareInterface
 {
     /**
      * @param StreamFactoryInterface $streamFactory Factory to create a stream.
-     * @param array $statusCodes List of HTTP status codes for which the body should be removed.
-     * @param array $keepHeadersOnStatusCode List of HTTP status codes for which {@see $removedHeaders} should be
+     * @param list<int> $statusCodes List of HTTP status codes for which the body should be removed.
+     * @param list<int> $keepHeadersOnStatusCode List of HTTP status codes for which {@see $removedHeaders} should be
      * kept even though the body is removed.
-     * @param array $removedHeaders List of headers to remove together with the body, for status codes not listed
-     * in {@see $keepHeadersOnStatusCode}.
-     *
-     * @psalm-param list<int> $statusCodes
-     * @psalm-param list<int> $keepHeadersOnStatusCode
-     * @psalm-param list<non-empty-string> $removedHeaders
+     * @param list<non-empty-string> $removedHeaders List of headers to remove together with the body, for status
+     * codes not listed in {@see $keepHeadersOnStatusCode}.
      */
     public function __construct(
         private readonly StreamFactoryInterface $streamFactory,
